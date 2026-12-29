@@ -106,8 +106,6 @@ Voice Chat einrichten:
 - Wählt euer Mikrofon und eure Kopfhörer aus.
 - Richtet Push-to-Talk oder Sprachaktivierung ein.
 
----
-
 ## 4. Whitelist - Minecraft-Spielername mitteilen
 
 Damit du unserem Server beitreten kannst, musst du zuerst zur Whitelist hinzugefügt werden.
