@@ -63,6 +63,8 @@ Lade das Modpack herunter:
   <strong>Minecraft Server-Modpack (.mrpack)</strong>
 </a>
 
+<br/>
+
 ![](images/03_upload-modpack.png)
 
 Wähle das heruntergeladene Modpack aus.
