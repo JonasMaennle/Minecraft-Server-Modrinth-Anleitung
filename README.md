@@ -58,7 +58,10 @@ Klicke auf **Create an Instance**
 ![](images/02_create-instance.png)
 
 Lade das Modpack herunter:
-[**Minecraft Server-Modpack herunterladen (.mrpack)**](downloads/Betreutes%20Craften%20-%20Community%201.0.0.mrpack)
+
+<a href="downloads/Betreutes%20Craften%20-%20Community%201.0.0.mrpack" download>
+  <strong>Minecraft Server-Modpack (.mrpack)</strong>
+</a>
 
 ![](images/03_upload-modpack.png)
 
