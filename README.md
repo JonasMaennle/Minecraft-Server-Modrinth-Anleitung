@@ -84,8 +84,8 @@ Alle Mods und die Serververbindung sind bereits hinterlegt.
 ### 3.1 Shader auswählen
 
 - Options → Video Settings → Shader Packs
-- Sildur's Enhanced Default – für schwächere PCs.
-- Sildur's Vibrant Extreme – für leistungsstarke PCs.
+- Sildur's Enhanced Default - für schwächere PCs.
+- Sildur's Vibrant Extreme - für leistungsstarke PCs.
 
 ![](images/07_video-settings.png)
 
@@ -107,6 +107,15 @@ Voice Chat einrichten:
 - Richtet Push-to-Talk oder Sprachaktivierung ein.
 
 ---
+
+## 4. Whitelist - Minecraft-Spielername mitteilen
+
+Damit du unserem Server beitreten kannst, musst du zuerst zur Whitelist hinzugefügt werden.
+
+Teile uns dafür bitte deinen **Minecraft-Spielernamen (Ingame-Name)** mit.
+
+Sobald du freigeschaltet bist, kannst du dem Server beitreten. 😊
+
 
 ## ⚠️ Wichtig für zukünftige Spielstarts
 
