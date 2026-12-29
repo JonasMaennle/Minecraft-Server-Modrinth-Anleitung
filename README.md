@@ -42,13 +42,65 @@ Lade anschließend die Modrinth App für dein Betriebssystem herunter:
 
 Installiere die heruntergeladene Anwendung und starte sie anschließend.
 
----
 
-## 3. Modrinth mit Minecraft verknüpfen
+### 2.1 Modrinth mit Minecraft verknüpfen
 
 Klicke in der Modrinth App rechts auf **Sign in to Minecraft**.
 
-![Sign in to Minecraft](images/sign-in-to-minecraft.png)
+![](images/01_sign-in-to-minecraft.png)
 
 Folge anschließend den Anweisungen zur Anmeldung mit deinem Microsoft-Konto.
 
+### 2.2 Modrinth Modpack hinzufügen
+
+Klicke auf **Create an Instance**
+
+![](images/02_create-instance.png)
+
+Lade das Modpack herunter:
+[**Minecraft Server-Modpack herunterladen (.mrpack)**](downloads/Betreutes%20Craften%20-%20Community%201.0.0.mrpack)
+
+![](images/03_upload-modpack.png)
+
+Wähle das heruntergeladene Modpack aus.
+
+![](images/04_install.png)
+
+Starte Minecraft über den **Play**-Button. 
+Alle Mods und die Serververbindung sind bereits hinterlegt.
+
+![](images/05_play.png)
+
+## 3. Minecraft Settings
+
+- Der Server ist unter Mulitplayer im Minecraft-Laucher hinerlegt
+- ggf. müssen Settings oder Shaderpacks noch angepasst werden
+  - Zwei Shader sind bereits im Modpack enthalten
+
+
+![](images/06_server-view.png)
+
+### 3.1 Shader auswählen
+
+- Options → Video Settings → Shader Packs
+- Sildur's Enhanced Default – für schwächere PCs.
+- Sildur's Vibrant Extreme – für leistungsstarke PCs.
+
+![](images/07_video-settings.png)
+
+![](images/08_shader-packs.png)
+
+![](images/09_auswahl.png)
+
+![](images/10_fertig.png)
+
+Viel besser! :-)
+
+---
+
+## 3.2 Voice Chat einrichten
+
+Voice Chat einrichten:
+- Drückt im Spiel die Taste V.
+- Wählt euer Mikrofon und eure Kopfhörer aus.
+- Richtet Push-to-Talk oder Sprachaktivierung ein.
