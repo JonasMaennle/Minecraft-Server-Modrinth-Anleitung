@@ -97,8 +97,6 @@ Alle Mods und die Serververbindung sind bereits hinterlegt.
 
 Viel besser! :-)
 
----
-
 ## 3.2 Voice Chat einrichten
 
 Mit dem Voice Chat kannst du direkt im Spiel mit anderen Spielern sprechen, die sich gerade in deiner Nähe befinden.
