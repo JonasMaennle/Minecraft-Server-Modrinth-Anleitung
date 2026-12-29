@@ -15,6 +15,8 @@ Wir nutzen Modrinth, um sicherzustellen, dass alle Spieler die gleiche Mod-Zusam
 
 </details>
 
+**[Live-Map ansehen](http://109.71.254.240:30068)** - Wirf einen Blick auf unsere aktuelle Serverwelt!
+
 ## Voraussetzungen
 
 Bevor es losgeht, benötigst du einen gültigen Minecraft-Account sowie **Minecraft: Java Edition**.
