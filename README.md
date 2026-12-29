@@ -101,6 +101,8 @@ Viel besser! :-)
 
 ## 3.2 Voice Chat einrichten
 
+Mit dem Voice Chat kannst du direkt im Spiel mit anderen Spielern sprechen, die sich gerade in deiner Nähe befinden.
+
 Voice Chat einrichten:
 - Drückt im Spiel die Taste V.
 - Wählt euer Mikrofon und eure Kopfhörer aus.
