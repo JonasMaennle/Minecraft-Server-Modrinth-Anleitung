@@ -105,3 +105,13 @@ Voice Chat einrichten:
 - Drückt im Spiel die Taste V.
 - Wählt euer Mikrofon und eure Kopfhörer aus.
 - Richtet Push-to-Talk oder Sprachaktivierung ein.
+
+---
+
+## ⚠️ Wichtig für zukünftige Spielstarts
+
+Bitte starte Minecraft auch in Zukunft immer über die **Modrinth App** und nicht direkt über den Minecraft Launcher.
+
+Nur so wird sichergestellt, dass das richtige Modpack mit allen benötigten Mods verwendet wird.
+
+Viel Spaß beim Spielen und willkommen auf dem Server!
